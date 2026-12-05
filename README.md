@@ -84,17 +84,7 @@ dotnet publish FrameHUD\FrameHUD.csproj -c Release -p:StorePackage=true
 - **.NET 8 SDK** (`net8.0-windows`)
 - **Windows 10/11 SDK** (`makeappx.exe` / `makepri.exe`) pour la génération du package MSIX
 
-### Compilation
 
-#### 1. Version Portable (`./Release_Portable/FrameHud.Rs.exe`)
-```powershell
-dotnet publish FrameHUD\FrameHUD.csproj -c Release -o .\Release_Portable
-```
-
-#### 2. Package Microsoft Store MSIX (`./Store_Package/FrameHud.Rs_1.0.0.0_x64.msix`)
-```powershell
-dotnet publish FrameHUD\FrameHUD.csproj -c Release -p:StorePackage=true
-```
 
 ### Stockage local & Confidentialité
 
